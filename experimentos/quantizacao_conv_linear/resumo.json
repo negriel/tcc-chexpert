@@ -1,0 +1,28 @@
+{
+  "config": "conv_linear",
+  "descricao_config": "só convoluções e camadas lineares em int8; BatchNorm, ReLU e concatenações em float",
+  "n_calibracao_validacao": 640,
+  "threads_cpu": 4,
+  "media": {
+    "mb_fp32": 30.517456,
+    "mb_int8": 8.727638,
+    "ms_lote32_fp32": 1244.5230959999967,
+    "ms_lote32_int8": 1068.4046226666624,
+    "auc14_fp32": 0.7637026126992223,
+    "auc14_int8": 0.7447093544526142,
+    "auc5_fp32": 0.7761001969235961,
+    "auc5_int8": 0.7598600431204717,
+    "queda_auc14": 0.018993258246608115
+  },
+  "desvio_amostral": {
+    "mb_fp32": 0.0,
+    "mb_int8": 0.0,
+    "ms_lote32_fp32": 22.78568940818991,
+    "ms_lote32_int8": 24.581822921967536,
+    "auc14_fp32": 0.00032825406307468235,
+    "auc14_int8": 0.0015455909490462551,
+    "auc5_fp32": 0.000537007869944357,
+    "auc5_int8": 0.001890378034993072,
+    "queda_auc14": 0.0015570822284186707
+  }
+}

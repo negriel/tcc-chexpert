@@ -1,0 +1,33 @@
+{
+  "nome": "T_A1_sem_sinteticas",
+  "fim": "2026-11-03T16:00:40",
+  "melhor_epoca": 5,
+  "epocas_executadas": 12,
+  "auc_val_melhor": 0.7226247725112153,
+  "auc5_val_melhor": 0.7447736198436694,
+  "auc_treino_no_melhor": 0.795013834749513,
+  "gap_no_melhor": 0.07238906223829777,
+  "gap_final": 0.14264318096689477,
+  "loss_val_subiu_desde_min": 0.005893412744782223,
+  "min_por_epoca": 11.047450083494189,
+  "minutos_total": 132.56940100193026,
+  "motivo_parada": "early stopping (4 épocas sem melhora na Fase 3)",
+  "n_treino": 20029,
+  "n_sinteticas": 0,
+  "auc_val_por_classe_no_melhor": {
+    "No Finding": 0.848075668052739,
+    "Enlarged Cardiomediastinum": 0.5479123868637266,
+    "Cardiomegaly": 0.7668303548598211,
+    "Lung Opacity": 0.6934232885702666,
+    "Lung Lesion": 0.7121797361616421,
+    "Edema": 0.8066877111858957,
+    "Consolidation": 0.6514172884311903,
+    "Pneumonia": 0.6881138339816164,
+    "Atelectasis": 0.6761184377714778,
+    "Pneumothorax": 0.7565744407151193,
+    "Pleural Effusion": 0.8228143069699624,
+    "Pleural Other": 0.7258421563216084,
+    "Fracture": 0.6276406293636249,
+    "Support Devices": 0.7931165759083216
+  }
+}

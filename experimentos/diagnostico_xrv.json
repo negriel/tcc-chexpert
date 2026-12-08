@@ -1,0 +1,70 @@
+{
+  "n": 5000,
+  "auc": {
+    "A_xrv_nativo_fp32": {
+      "Enlarged Cardiomediastinum": 0.4861931759064331,
+      "Cardiomegaly": 0.6685873445184746,
+      "Lung Opacity": 0.6903918281279707,
+      "Lung Lesion": 0.5010008927463497,
+      "Edema": 0.7445213950037102,
+      "Consolidation": 0.6074344094552748,
+      "Pneumonia": 0.5880053084407012,
+      "Atelectasis": 0.6068379607846823,
+      "Pneumothorax": 0.6165248904809049,
+      "Pleural Effusion": 0.7542393580241158,
+      "Fracture": 0.44880451849737796
+    },
+    "B_nosso_preproc_fp32": {
+      "Enlarged Cardiomediastinum": 0.48948462926574604,
+      "Cardiomegaly": 0.6702171793800529,
+      "Lung Opacity": 0.6911506434446615,
+      "Lung Lesion": 0.5027213252629983,
+      "Edema": 0.7430659093984945,
+      "Consolidation": 0.6077488454347015,
+      "Pneumonia": 0.5901358214964622,
+      "Atelectasis": 0.6081359223643148,
+      "Pneumothorax": 0.616865920235751,
+      "Pleural Effusion": 0.755337821389355,
+      "Fracture": 0.4504379525534237
+    },
+    "C_nosso_preproc_amp": {
+      "Enlarged Cardiomediastinum": 0.489484170909896,
+      "Cardiomegaly": 0.670221284019028,
+      "Lung Opacity": 0.6911514436295361,
+      "Lung Lesion": 0.502727357332929,
+      "Edema": 0.7430188679245282,
+      "Consolidation": 0.6077649951316255,
+      "Pneumonia": 0.5902106957572077,
+      "Atelectasis": 0.6081230974309211,
+      "Pneumothorax": 0.6168338977049431,
+      "Pleural Effusion": 0.7553629097002093,
+      "Fracture": 0.45040803977125055
+    },
+    "T_E2_gradual_cosseno_ep12": {
+      "Enlarged Cardiomediastinum": 0.5811562576344896,
+      "Cardiomegaly": 0.7855993139389142,
+      "Lung Opacity": 0.7231272313155231,
+      "Lung Lesion": 0.7172139764783741,
+      "Edema": 0.8309252889923884,
+      "Consolidation": 0.660275389601086,
+      "Pneumonia": 0.6876278844122927,
+      "Atelectasis": 0.6921096702151592,
+      "Pneumothorax": 0.7510258427942574,
+      "Pleural Effusion": 0.8274226891561522,
+      "Fracture": 0.6768085709438023
+    },
+    "T_F1_pesos_mimic_ep13": {
+      "Enlarged Cardiomediastinum": 0.5670377515628788,
+      "Cardiomegaly": 0.7736523224193914,
+      "Lung Opacity": 0.7061393064253565,
+      "Lung Lesion": 0.6263382578003281,
+      "Edema": 0.8063830800031734,
+      "Consolidation": 0.630897020422327,
+      "Pneumonia": 0.6339908929797233,
+      "Atelectasis": 0.6591112144937803,
+      "Pneumothorax": 0.682673240871845,
+      "Pleural Effusion": 0.7870292138003191,
+      "Fracture": 0.6346379229348657
+    }
+  }
+}

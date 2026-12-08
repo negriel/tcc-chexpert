@@ -1,0 +1,57 @@
+conjunto,patologia,imagens,positivo,incerto,negativo,nao_mencionado,positivo_uones
+train_triagem,No Finding,20029,1814,0,0,18215,1814
+train_triagem,Enlarged Cardiomediastinum,20029,979,1018,1594,16438,1997
+train_triagem,Cardiomegaly,20029,2518,675,902,15934,3193
+train_triagem,Lung Opacity,20029,9815,497,568,9149,10312
+train_triagem,Lung Lesion,20029,772,123,74,19060,895
+train_triagem,Edema,20029,5144,1213,1732,11940,6357
+train_triagem,Consolidation,20029,1322,2549,2113,14045,3871
+train_triagem,Pneumonia,20029,500,1696,206,17627,2196
+train_triagem,Atelectasis,20029,3075,3188,102,13664,6263
+train_triagem,Pneumothorax,20029,1805,259,5010,12955,2064
+train_triagem,Pleural Effusion,20029,8061,999,2712,8257,9060
+train_triagem,Pleural Other,20029,274,189,21,19545,463
+train_triagem,Fracture,20029,764,44,207,19014,808
+train_triagem,Support Devices,20029,11113,96,560,8260,11209
+train_final,No Finding,85008,7594,0,0,77414,7594
+train_final,Enlarged Cardiomediastinum,85008,3928,4559,6693,69828,8487
+train_final,Cardiomegaly,85008,10338,2949,3516,68205,13287
+train_final,Lung Opacity,85008,41919,1941,2239,38909,43860
+train_final,Lung Lesion,85008,3199,515,325,80969,3714
+train_final,Edema,85008,22162,5218,7056,50572,27380
+train_final,Consolidation,85008,5844,10762,8693,59709,16606
+train_final,Pneumonia,85008,2076,7062,841,75029,9138
+train_final,Atelectasis,85008,13174,13281,461,58092,26455
+train_final,Pneumothorax,85008,8034,1192,21239,54543,9226
+train_final,Pleural Effusion,85008,34223,4276,11223,35286,38499
+train_final,Pleural Other,85008,1122,816,72,82998,1938
+train_final,Fracture,85008,3298,202,921,80587,3500
+train_final,Support Devices,85008,47879,428,2355,34346,48307
+val,No Finding,19421,1767,0,0,17654,1767
+val,Enlarged Cardiomediastinum,19421,981,1059,1615,15766,2040
+val,Cardiomegaly,19421,2365,674,786,15596,3039
+val,Lung Opacity,19421,9643,447,548,8783,10090
+val,Lung Lesion,19421,716,108,83,18514,824
+val,Edema,19421,4982,1215,1661,11563,6197
+val,Consolidation,19421,1244,2509,1984,13684,3753
+val,Pneumonia,19421,479,1670,190,17082,2149
+val,Atelectasis,19421,3015,3031,86,13289,6046
+val,Pneumothorax,19421,1858,275,4996,12292,2133
+val,Pleural Effusion,19421,7899,996,2554,7972,8895
+val,Pleural Other,19421,255,186,26,18954,441
+val,Fracture,19421,754,56,210,18401,810
+val,Support Devices,19421,10902,87,555,7877,10989
+test,No Finding,18915,1666,0,0,17249,1666
+test,Enlarged Cardiomediastinum,18915,990,981,1534,15410,1971
+test,Cardiomegaly,18915,2290,638,807,15180,2928
+test,Lung Opacity,18915,9343,472,496,8604,9815
+test,Lung Lesion,18915,689,111,80,18035,800
+test,Edema,18915,4894,1179,1560,11282,6073
+test,Consolidation,18915,1305,2340,1922,13348,3645
+test,Pneumonia,18915,477,1610,190,16638,2087
+test,Atelectasis,18915,2999,2917,105,12894,5916
+test,Pneumothorax,18915,1682,277,4697,12259,1959
+test,Pleural Effusion,18915,7624,975,2505,7811,8599
+test,Pleural Other,18915,249,160,20,18486,409
+test,Fracture,18915,735,52,229,17899,787
+test,Support Devices,18915,10548,71,541,7755,10619

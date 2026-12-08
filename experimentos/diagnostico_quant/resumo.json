@@ -1,0 +1,53 @@
+{
+  "run": "F_seed85",
+  "n_aval": 4004,
+  "auc14_fp32": 0.7604336111840052,
+  "auc5_fp32": 0.7686027484910399,
+  "mb_fp32": 30.517456,
+  "ms_lote32_fp32": 1233.3598199999997,
+  "descricoes": {
+    "tudo": "todas as camadas em int8 (padrão do fbgemm, ativações com 7 bits)",
+    "tudo_8bits": "todas as camadas em int8, ativações com 8 bits",
+    "tudo_sem_classificador": "todas as camadas em int8, menos o classificador (cabeça), que fica em float",
+    "conv_linear": "só convoluções e camadas lineares em int8; BatchNorm, ReLU e concatenações em float",
+    "conv_linear_8bits": "só convoluções e lineares em int8, ativações com 8 bits"
+  },
+  "testes": [
+    {
+      "config": "tudo_sem_classificador",
+      "n_calibracao": 640,
+      "auc14_fp32": 0.7604336111840052,
+      "auc14_int8": 0.719861750543122,
+      "queda_auc14": 0.04057186064088325,
+      "auc5_int8": 0.7366029950807986,
+      "queda_auc5": 0.031999753410241305,
+      "mb_int8": 10.060562,
+      "ms_lote32_int8": 605.1742100000013,
+      "minutos": 4.238976005713145
+    },
+    {
+      "config": "conv_linear",
+      "n_calibracao": 640,
+      "auc14_fp32": 0.7604336111840052,
+      "auc14_int8": 0.7418694550015411,
+      "queda_auc14": 0.018564156182464098,
+      "auc5_int8": 0.7538271644020057,
+      "queda_auc5": 0.014775584089034233,
+      "mb_int8": 8.727638,
+      "ms_lote32_int8": 1055.6987400000025,
+      "minutos": 4.521268649895986
+    },
+    {
+      "config": "conv_linear_8bits",
+      "n_calibracao": 640,
+      "auc14_fp32": 0.7604336111840052,
+      "auc14_int8": 0.7176400727869012,
+      "queda_auc14": 0.04279353839710398,
+      "auc5_int8": 0.7184444356238571,
+      "queda_auc5": 0.050158312867182864,
+      "mb_int8": 8.727638,
+      "ms_lote32_int8": 1053.393779999999,
+      "minutos": 4.541196902592977
+    }
+  ]
+}

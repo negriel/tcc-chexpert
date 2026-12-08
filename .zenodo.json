@@ -1,0 +1,14 @@
+{
+  "title": "Código e diário de experimentos: otimização e avaliação de equidade em modelos de aprendizado profundo para classificação de patologias torácicas",
+  "upload_type": "software",
+  "description": "Código, registros de execução e diário de experimentos do trabalho de conclusão de curso de Gabriel Teodoro Ribeiro (Bacharelado em Ciência da Computação, Universidade Federal de Uberlândia). Treino de uma DenseNet-121 no CheXpert-v1.0-small com divisão por paciente, triagem de configurações, cinco sementes, análise de equidade por sexo e faixa etária e quantização para inteiros de 8 bits. As imagens e os rótulos do CheXpert não estão incluídos.",
+  "creators": [
+    {"name": "Ribeiro, Gabriel Teodoro", "affiliation": "Universidade Federal de Uberlândia"}
+  ],
+  "contributors": [
+    {"name": "Nascimento, Marcelo Zanchetta do", "affiliation": "Universidade Federal de Uberlândia", "type": "Supervisor"}
+  ],
+  "license": "MIT",
+  "language": "por",
+  "keywords": ["CheXpert", "DenseNet-121", "radiografia torácica", "equidade algorítmica", "quantização", "aprendizado profundo"]
+}

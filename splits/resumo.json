@@ -1,0 +1,32 @@
+{
+  "seed_divisao": 2024,
+  "criterio": "apenas frontais; divisão por paciente; 80/10/10",
+  "conjuntos": {
+    "train": {
+      "imagens": 152691,
+      "pacientes": 51628
+    },
+    "val": {
+      "imagens": 19421,
+      "pacientes": 6453
+    },
+    "test": {
+      "imagens": 18915,
+      "pacientes": 6453
+    },
+    "train_final": {
+      "imagens": 85008,
+      "pacientes": 28603
+    },
+    "train_triagem": {
+      "imagens": 20029,
+      "pacientes": 6903
+    }
+  },
+  "diagnostico_divisao_antiga": {
+    "imagens_teste_antigo": 20000,
+    "pacientes_teste_antigo": 15179,
+    "imagens_teste_com_paciente_no_pool": 17701,
+    "imagens_teste_com_paciente_no_treino_seed85": 14596
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "n_teste": 18915,
+  "pacientes_teste": 6453,
+  "auc14_seeds_media": 0.763698884351404,
+  "auc14_seeds_desvio_amostral": 0.0003423646832014339,
+  "auc14_seeds_min": 0.7631693486766137,
+  "auc14_seeds_max": 0.7640693818317877,
+  "auc5_seeds_media": 0.7761054703982673,
+  "auc14_combinacao": 0.7660426810091184,
+  "auc5_combinacao": 0.7782582000763827,
+  "auc14_combinacao_ic95_paciente": [
+    0.7620978695791691,
+    0.7701567310853363
+  ]
+}

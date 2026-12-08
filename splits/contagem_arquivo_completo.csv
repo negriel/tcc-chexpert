@@ -1,0 +1,15 @@
+patologia,positivo,incerto,negativo,em_branco,u_ones,outros_valores,confere_com_texto
+No Finding,22381,0,0,201033,22381,0,True
+Enlarged Cardiomediastinum,10798,12403,21638,178575,23201,0,True
+Cardiomegaly,27000,8087,11116,177211,35087,0,True
+Lung Opacity,105581,5598,6599,105636,111179,0,True
+Lung Lesion,9186,1488,1270,211470,10674,0,True
+Edema,52246,12984,20726,137458,65230,0,True
+Consolidation,14783,27742,28097,152792,42525,0,True
+Pneumonia,6039,18770,2799,195806,24809,0,True
+Atelectasis,33376,33739,1328,154971,67115,0,True
+Pneumothorax,19448,3145,56341,144480,22593,0,True
+Pleural Effusion,86187,11628,35396,90203,97815,0,True
+Pleural Other,3523,2653,316,216922,6176,0,True
+Fracture,9040,642,2512,211220,9682,0,True
+Support Devices,116001,1079,6137,100197,117080,0,True
